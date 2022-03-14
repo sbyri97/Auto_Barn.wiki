@@ -11,10 +11,11 @@
 
 
 # Individual Car Details Page
-<img width="732" alt="Screen Shot 2022-03-14 at 3 42 00 PM" src="https://user-images.githubusercontent.com/85528106/158272737-cdc0496f-97dc-4472-8707-f08cfe8c58d8.png">
+<img width="738" alt="Screen Shot 2022-03-14 at 4 09 24 PM" src="https://user-images.githubusercontent.com/85528106/158275402-4562e35f-8457-46b5-ab3b-911b23849dc3.png">
+
 
 # Individual Car Details Page (continued)
-<img width="779" alt="Screen Shot 2022-03-14 at 3 44 55 PM" src="https://user-images.githubusercontent.com/85528106/158273005-546d40ec-e4fb-4cfa-bf93-a864514cf660.png">
+<img width="776" alt="Screen Shot 2022-03-14 at 4 09 31 PM" src="https://user-images.githubusercontent.com/85528106/158275410-7bc58706-c750-4963-a060-3e42831d4824.png">
 
 
 # Creating and editing a listing
