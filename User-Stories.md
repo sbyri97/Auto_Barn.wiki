@@ -62,7 +62,7 @@ _**Acceptance Criteria**_
 - [ ] Logged in Users can click on their favorites list that is found under their profile to see all the cars in the favorites list.
 - [ ] Logged in users can then delete a car that they no longer wish to shop for from the list by clicking the delete button.
 
-## Book a car to try for 5 days (Create, read, delete)
+## Book a car to try for 5 days (Create, read, edit, delete)
 
 * As a signed in user, I want to be able to try a car that I am about to buy for 5 days.
 
@@ -71,6 +71,7 @@ _**Acceptance Criteria**_
 - [ ] A logged in user will be able to see a try now button that is clickable to open the calendar for reserving the car to try.
 - [ ] The logged in user will be able to select a start date and an end date (must be 5 days or less) in order to reserve a car.
 - [ ] The booking and its details can be see under the bookings tab in the users profile.
-- [ ] The book can be deleted if they no longer wish to try the vehicle.
+- [ ] The booking can be deleted if they no longer wish to try the vehicle.
+- [ ] The booking can be edited to change start date and end date if they wish to change the days of rental.
 
 
