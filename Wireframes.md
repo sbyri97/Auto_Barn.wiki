@@ -15,7 +15,7 @@
 <img width="732" alt="Screen Shot 2022-03-14 at 3 42 00 PM" src="https://user-images.githubusercontent.com/85528106/158272737-cdc0496f-97dc-4472-8707-f08cfe8c58d8.png">
 
 # Individual Car Details Page (continued)
-<img width="732" alt="Screen Shot 2022-03-14 at 3 42 00 PM" src="https://user-images.githubusercontent.com/85528106/158272737-cdc0496f-97dc-4472-8707-f08cfe8c58d8.png">
+<img width="779" alt="Screen Shot 2022-03-14 at 3 44 55 PM" src="https://user-images.githubusercontent.com/85528106/158273005-546d40ec-e4fb-4cfa-bf93-a864514cf660.png">
 
 
 # Individual Car Details Page (continued_2)
