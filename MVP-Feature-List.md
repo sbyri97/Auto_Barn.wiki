@@ -12,8 +12,9 @@
 * Logged in users can delete their listing.
 * Logged in users can view all the cars that they listed for sale.
 
-### 3. Book cars to Try for 5 days (CRD)
+### 3. Book cars to Try for 5 days (CRUD)
 * Logged in users can view a car that they like and book it for 5 days maximum.
+* Logged in users can then edit a booking that they made.
 * Logged in users can then delete a booking that they made.
 * Logged in users can view their bookings that they made.
 
