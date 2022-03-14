@@ -12,17 +12,16 @@
 * Logged in users can delete their listing.
 * Logged in users can view all the cars that they listed for sale.
 
-### 3. Favorites list (CRD)
-* Logged in users can add cars that they are shopping for to a favorites list.
-* Logged in users can see all cars in their favorites list.
-* Logged in users delete a car from a favorites list.
-
-### 4. Search for cars
-* Logged in users can search for vehicles by location, make and/or model.
-
-### 5. Book cars to Try for 5 days (CRD)
+### 3. Book cars to Try for 5 days (CRD)
 * Logged in users can view a car that they like and book it for 5 days maximum.
 * Logged in users can then delete a booking that they made.
 * Logged in users can view their bookings that they made.
 
-### 6. Hosting on Heroku 
+### 4. Search for cars
+* Logged in users can search for vehicles by location, make and/or model.
+
+### 5. Favorites list (CRD)
+* Logged in users can add cars that they are shopping for to a favorites list.
+* Logged in users can see all cars in their favorites list.
+* Logged in users delete a car from a favorites list.
+
