@@ -1,9 +1,15 @@
 
-# Home Page (splash page)
-<img width="658" alt="Screen Shot 2022-03-14 at 3 26 11 PM" src="https://user-images.githubusercontent.com/85528106/158271167-cdc4275c-0eac-42d5-94bd-65e5bafba60e.png">
+# Home Page (splash
+<img width="657" alt="Screen Shot 2022-03-14 at 4 17 45 PM" src="https://user-images.githubusercontent.com/85528106/158276357-7f730efe-5e25-4f4e-be7d-1026516b33c8.png">
+ page)
+
 
 # Home Page (continued)
 <img width="775" alt="Screen Shot 2022-03-14 at 3 26 54 PM" src="https://user-images.githubusercontent.com/85528106/158271213-688efdd8-07c7-4c12-b44b-96bb8ea1c821.png">
+
+# Search Modal
+<img width="777" alt="Screen Shot 2022-03-14 at 4 19 28 PM" src="https://user-images.githubusercontent.com/85528106/158276389-8fd66549-fffc-4f3e-a10a-24f308f974c6.png">
+
 
 
 # All Vehicles Page
