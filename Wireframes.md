@@ -8,7 +8,8 @@
 
 
 # All Vehicles Page
-![Cars design_3](https://user-images.githubusercontent.com/85528106/158267774-1e44a4af-1452-465e-ad6b-b42b402da263.jpg)
+<img width="769" alt="Screen Shot 2022-03-14 at 3 37 35 PM" src="https://user-images.githubusercontent.com/85528106/158272266-eafc14b5-1a75-4936-b930-6211579f296d.png">
+
 
 # Individual Car Details Page
 ![Cars design_4](https://user-images.githubusercontent.com/85528106/158267861-4e4ec4d1-8c2b-456f-8a00-cb373578e1e6.jpg)
