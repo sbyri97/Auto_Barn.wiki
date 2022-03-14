@@ -1,4 +1,3 @@
-## CONVERTING TO DIGITAL DIAGRAM....(in progress)
 
 # Home Page (splash page)
 <img width="658" alt="Screen Shot 2022-03-14 at 3 26 11 PM" src="https://user-images.githubusercontent.com/85528106/158271167-cdc4275c-0eac-42d5-94bd-65e5bafba60e.png">
