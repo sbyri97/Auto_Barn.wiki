@@ -31,9 +31,8 @@
 # Creating and editing a listing Preview (page 4)
 <img width="770" alt="Screen Shot 2022-03-14 at 4 03 36 PM" src="https://user-images.githubusercontent.com/85528106/158274931-50f450f5-2ed4-4979-90d8-a15a6453c29e.png">
 
-# My Acco
+# My Account page
 <img width="597" alt="Screen Shot 2022-03-14 at 4 07 48 PM" src="https://user-images.githubusercontent.com/85528106/158275269-f2b2310a-cbd7-44bd-b717-bdbd2c279fc2.png">
-unt page
 
 
 
