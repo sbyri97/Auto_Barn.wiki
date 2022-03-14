@@ -27,6 +27,8 @@
 # Creating and editing a listing (page 3)
 <img width="777" alt="Screen Shot 2022-03-14 at 3 57 24 PM" src="https://user-images.githubusercontent.com/85528106/158274492-7e28eca3-93c1-48ff-938e-fdb4836df926.png">
 
+# Creating and editing a listing Preview (page 4)
+<img width="770" alt="Screen Shot 2022-03-14 at 4 03 36 PM" src="https://user-images.githubusercontent.com/85528106/158274931-50f450f5-2ed4-4979-90d8-a15a6453c29e.png">
 
 
 
