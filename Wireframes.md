@@ -1,10 +1,11 @@
 ## CONVERTING TO DIGITAL DIAGRAM....(in progress)
 
 # Home Page (splash page)
-![Cars design_1](https://user-images.githubusercontent.com/85528106/158267605-9fd584ac-efc4-42f2-964f-047b31111e66.jpg)
+<img width="658" alt="Screen Shot 2022-03-14 at 3 26 11 PM" src="https://user-images.githubusercontent.com/85528106/158271167-cdc4275c-0eac-42d5-94bd-65e5bafba60e.png">
 
 # Home Page (continued)
-![Cars design](https://user-images.githubusercontent.com/85528106/158267740-243d641c-14b1-4597-a2a9-36f49ea9e127.jpg)
+<img width="775" alt="Screen Shot 2022-03-14 at 3 26 54 PM" src="https://user-images.githubusercontent.com/85528106/158271213-688efdd8-07c7-4c12-b44b-96bb8ea1c821.png">
+
 
 # All Vehicles Page
 ![Cars design_3](https://user-images.githubusercontent.com/85528106/158267774-1e44a4af-1452-465e-ad6b-b42b402da263.jpg)
