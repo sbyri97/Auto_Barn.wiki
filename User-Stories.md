@@ -52,6 +52,7 @@ _**Acceptance Criteria**_
 - [ ] The booking and its details can be see under the bookings tab in the users profile.
 - [ ] The booking can be deleted if they no longer wish to try the vehicle.
 - [ ] The booking can be edited to change start date and end date if they wish to change the days of rental.
+* Note:
 
 # Future Directions (Below)
 ## Favorites Button (Create, Read, Delete)
