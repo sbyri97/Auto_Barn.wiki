@@ -53,7 +53,7 @@ _**Acceptance Criteria**_
 - [ ] The booking can be deleted if they no longer wish to try the vehicle.
 - [ ] The booking can be edited to change start date and end date if they wish to change the days of rental.
 
-# Future Directions
+# Future Directions (Below)
 ## Favorites Button (Create, Read, Delete)
 
 * As a signed in user, I want to be able to add cars that I am interested into a favorites list
