@@ -28,17 +28,6 @@ _**Acceptance Criteria**_
 
 - [ ] A demo user login button is clearly visible on both the /signup and /sign-in pages.
 
-## Search
-
-### Cars
-
-* As a signed in user, I want to be able to use the search feature to find cars based on make and model.
-
-_**Acceptance Criteria**_
-
-- [ ] Clickable search button that brings up the search bar.
-- [ ] The search page should find all cars that I search for.
-- [ ] Search should populate data when a user stops typing in the search bar.
 
 ## Sell Your Car (Listings: create, read, update, delete)
 
@@ -52,16 +41,6 @@ _**Acceptance Criteria**_
 - [ ] User can delete a car by clicking on the delete button found on the users individual profile page under their listed cars.
 - [ ] User can also edit the car listing by clicking on "edit car details" in their users individual profile page.
 
-## Favorites Button (Create, Read, Delete)
-
-* As a signed in user, I want to be able to add cars that I am interested into a favorites list
-
-_**Acceptance Criteria**_
-
-- [ ] There is a button on every car page that has a favorites icon that can be clicked to automatically add the car to a users favorites list.
-- [ ] Logged in Users can click on their favorites list that is found under their profile to see all the cars in the favorites list.
-- [ ] Logged in users can then delete a car that they no longer wish to shop for from the list by clicking the delete button.
-
 ## Book a car to try for 5 days (Create, read, edit, delete)
 
 * As a signed in user, I want to be able to try a car that I am about to buy for 5 days.
@@ -74,4 +53,24 @@ _**Acceptance Criteria**_
 - [ ] The booking can be deleted if they no longer wish to try the vehicle.
 - [ ] The booking can be edited to change start date and end date if they wish to change the days of rental.
 
+## Favorites Button (Create, Read, Delete)
 
+* As a signed in user, I want to be able to add cars that I am interested into a favorites list
+
+_**Acceptance Criteria**_
+
+- [ ] There is a button on every car page that has a favorites icon that can be clicked to automatically add the car to a users favorites list.
+- [ ] Logged in Users can click on their favorites list that is found under their profile to see all the cars in the favorites list.
+- [ ] Logged in users can then delete a car that they no longer wish to shop for from the list by clicking the delete button.
+
+## Search
+
+### Cars
+
+* As a signed in user, I want to be able to use the search feature to find cars based on make and model.
+
+_**Acceptance Criteria**_
+
+- [ ] Clickable search button that brings up the search bar.
+- [ ] The search page should find all cars that I search for.
+- [ ] Search should populate data when a user stops typing in the search bar.
