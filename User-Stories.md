@@ -52,7 +52,6 @@ _**Acceptance Criteria**_
 - [ ] The booking and its details can be see under the bookings tab in the users profile.
 - [ ] The booking can be deleted if they no longer wish to try the vehicle.
 - [ ] The booking can be edited to change start date and end date if they wish to change the days of rental.
-* Note: When editing a booking: a user may not select the same date range or dates within their existing booking. i.e. If the original booking dates are March 28 - March 30th, the new start date and end date must be before March 28th or after March 30th (March 25 - March 27 or March 31 - April 2)
 
 # Future Directions (Below)
 ## Favorites Button (Create, Read, Delete)
